@@ -1,0 +1,1 @@
+python -m streamlit run c:/nada/ia/app.py 
